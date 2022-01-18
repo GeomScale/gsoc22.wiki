@@ -10,10 +10,10 @@ Mentors, please edit this wiki page, and add your ideas to the table below.
 
 Contributors, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project **test** and post a link to your solution on the proposal's wiki page.
 
- Proposal                        | Mentors                  | Languages |
----------------------------------|--------------------------|-----------|
- [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |
- [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | V Fisikopoulos, M Papachristou, E Tsigaridas | C++ |
+ Proposal                        | Mentors                  | Languages | Type |
+---------------------------------|--------------------------|-----------|------|
+ [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |      |
+ [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2022/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | V Fisikopoulos, M Papachristou, E Tsigaridas | C++ | large |
 
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, if **GeomScale** is accepted as an org, thus only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
