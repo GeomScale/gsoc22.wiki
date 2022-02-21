@@ -10,7 +10,7 @@ with other R software that can solve LPs.
 
 ## Related work
 
-A few CRAN R packages that can solve LPs are: (i) [nloptr](), (ii) [quadprog](), (iii) [solveqp](), (iv) [ipop]().
+A few CRAN R packages that can solve LPs are: (i) [nloptr](https://CRAN.R-project.org/package=nloptr), (ii) [quadprog](https://CRAN.R-project.org/package=quadprog), (iii) [qpmadr](https://CRAN.R-project.org/package=qpmadr), (iv) [ipop](https://cran.r-project.org/web/packages/ROI.plugin.ipop/index.html).
 However, the student will have to take into account other open-source R packages.  
 
 
