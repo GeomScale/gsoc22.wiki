@@ -14,7 +14,7 @@ Contributors, please look for a project that interests you in the table below. B
 ---------------------------------|--------------------------|-----------|------|
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |      |
  [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2022/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | V Fisikopoulos, M Papachristou, E Tsigaridas | C++ | large |  
-[Randomized solver for Linear Programs](https://github.com/GeomScale/gsoc2022/wiki/Randomized-Linear-Programming-solver)  |  A Chalkis, F. Rouillier, E. Tsigaridas  | C++ | large |  
+[Randomized solver for Linear Programs](https://github.com/GeomScale/gsoc2022/wiki/Randomized-Linear-Programming-solver)  |  A Chalkis, F. Rouillier, E. Tsigaridas  | C++/R | large |  
 [Two player zero sum continuous games with an SOS solver](https://github.com/GeomScale/gsoc2022/wiki/Two-player-zero-sum-continuous-games-with-an-SOS-solver) | V Fisikipoulos, E Tsigaridas | C++ | large |  
 
 
