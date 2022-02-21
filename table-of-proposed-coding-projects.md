@@ -14,11 +14,12 @@ Contributors, please look for a project that interests you in the table below. B
 ---------------------------------|--------------------------|-----------|------|
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |      |
  [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2022/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | V Fisikopoulos, M Papachristou, E Tsigaridas | C++ | large |  
-[Randomized solver for Linear Programs](https://github.com/GeomScale/gsoc2022/wiki/Randomized-Linear-Programming-solver)  |  A Chalkis, F. Rouillier, E. Tsigaridas  | C++/R | large |  
+[Randomized solver for Linear Programs](https://github.com/GeomScale/gsoc2022/wiki/Randomized-solver-for-Linear-Programs)  |  A Chalkis, F. Rouillier, E. Tsigaridas  | C++/R | large |  
 [Two players zero sum continuous games with an SOS solver](https://github.com/GeomScale/gsoc2022/wiki/Two-player-zero-sum-continuous-games-with-an-SOS-solver) | V Fisikipoulos, E Tsigaridas | C++ | large | 
 [Maximum likelihood estimation of a multidimensional log-concave density](https://github.com/GeomScale/gsoc2021/wiki/Maximum-likelihood-estimation-of-a-multidimensional-log-concave-density) | E Tsigaridas, A Chalkis, I Psarros, C Konaxis | C++/R | large |  
 [Randomized SDP solver](https://github.com/GeomScale/gsoc2022/wiki/Randomized-solver-for-Semidefinite-Programs) | E Tsigaridas, V Fisikopoulos, A Chalkis  | C++/R | large |  
 [Integrate volesti sampling routines into cobra MATLAB toolbox](https://github.com/GeomScale/gsoc2022/wiki/Integrate-volesti-C---sampling-routines-into-cobra-MATLAB-toolbox) | E Tsigaridas, V Fisikopoulos, A Chalkis | C++/MATLAB | large |  
+[A comparative study of uniform high-dimensional samplers](https://github.com/GeomScale/gsoc2022/wiki/A-comparative-study-of-uniform-high-dimensional-samplers) |  A Chalkis, M. Papachristou, E Tsigaridas | C++/R | medium |  
 
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, if **GeomScale** is accepted as an org, thus only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
