@@ -30,7 +30,9 @@ the preprocess that is necessary for sampling and volume computation.
 
 - [Apostolos Chalkis](https://tolischal.github.io) <tolis.chal at gmail.com> is an expert in statistical software, computational geometry, and optimization, and has previous GSoC student experience (2018 & 2019) and mentoring experience with GeomScale (2020 & 2021).  
 
-- [Manolis Christoforou](http://users.uoa.gr/~echristo/) <emchristoforou at gmail.com> is an expert in open-source development, machine learning, and optimization. 
+- [Manolis Christoforou](http://users.uoa.gr/~echristo/) <emchristoforou at gmail.com> is an expert in open-source development, machine learning, and optimization.  
+
+- [Zafeirakis Zafeirakopoulos](http://zaf.zafeirakopoulos.info/index.html) <zafeirakopoulos at gmai.com> is an expert in implementing and benchmarking geometric and algebraic algorithms and has previous GSOC experience with the R-project (2018, 2019).  
 
 
 Students, please contact the first and the third mentor after completing at least one of the tests below.
