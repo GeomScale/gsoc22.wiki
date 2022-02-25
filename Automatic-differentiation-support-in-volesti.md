@@ -23,8 +23,9 @@ Automatic differentiation references and libraries:
 ## Details of your coding project
 
 The student will have to integrate into `volesti` the three above software for automatic differentiation
-and perform extensive comparison experiments to decide which option is the most efficient.
+and perform extensive comparison experiments to decide which option is the most efficient.  
 
+**Difficulty**: Hard  
 
 ## Expected impact
 
