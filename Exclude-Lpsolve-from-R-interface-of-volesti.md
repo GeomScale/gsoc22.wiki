@@ -22,6 +22,12 @@ in R. Then, the student will have to integrate the new function to the R interfa
 
 **Difficulty**: Easy  
 
+## Skills 
+
+* Required: C++, R
+* Preferred: Experience with mathematical software is a plus 
+
+
 ## Expected impact
 
 This is a very useful project for `volesti`, since it could be used for more complex inputs without failing to perform
