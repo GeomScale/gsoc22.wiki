@@ -15,6 +15,13 @@ The aim of the project is to integrate the C++ implementation of MMCS algorithm 
 
 **Difficulty**: Easy
 
+
+## Skills 
+
+* Required: C++, MATLAB
+* Preferred: Experience with computational biology or other mathematical software is a plus 
+
+
 ## Expected impact
 
 This project will offer new possibilities to the community of computational biology. More specifically, it will allow the complete analysis of networks by extending cobra with new more efficient methods and implementations. This is of high value considering the high increase of genome-scale metabolic reconstructions that are now available.  
