@@ -16,6 +16,13 @@ Markov Chain Monte Carlo integration to solve the optimization problem that appe
 The student will implement (a) the MCMC integration algorithm in [2] (b) approximate Shor’s r-algorithm based on (a) and
 (c) an approximation algorithm Maximum likelihood estimation of a multidimensional log-concave density given a set of `n` i.i.d. observations.
 
+**Difficulty**: Hard
+
+## Skills 
+
+* Required: C++, Probability theory, Basic applied math background
+* Preferred: Experience with statistical or other mathematical software is a plus 
+
 
 ## Expected impact  
 
