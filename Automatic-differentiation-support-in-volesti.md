@@ -29,7 +29,7 @@ and perform extensive comparison experiments to decide which option is the most 
 
 ## Skills 
 
-* Required: C++, Probability theory, Basic applied math background
+* Required: C++, Basic applied math background
 * Preferred: Experience with statistical or other mathematical software is a plus 
 
 ## Expected impact
