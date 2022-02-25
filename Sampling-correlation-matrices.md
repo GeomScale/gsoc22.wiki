@@ -18,7 +18,9 @@ The simplest method for constructing a correlation matrix is to use the rejectio
 The student will implement in C++ a class of the convex body that represents the set of correlation matrices. In that class, she/he has
 to implement the membership, boundary, and reflection oracles that the random walks in `volesti` require to operate (see [1] for more details). Moreover, the student will have to perform experiments to justify the efficiency of the implementation.  
 
-Matlab prototypes for the implementations will be given to the student.
+Matlab prototypes for the implementations will be given to the student.  
+
+**Difficulty**: Medium  
 
 
 ## Expected impact
