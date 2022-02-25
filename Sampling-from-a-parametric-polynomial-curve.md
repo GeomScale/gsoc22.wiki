@@ -23,7 +23,9 @@ The student will implement in C++ (a) the 4 methods mentioned above, (b) visuali
 the case of 2D and 3D, (c) expand the R interface exposing these methods. The student will finally
 perform empirical comparisons between the implemented methods.  
 
-Feel free to suggest new methods for sampling uniform points from a parametric polynomial curve.
+Feel free to suggest new methods for sampling uniform points from a parametric polynomial curve.  
+
+**Difficulty**: Medium  
 
 
 ## Expected impact
