@@ -28,6 +28,12 @@ Feel free to suggest new methods for sampling uniform points from a parametric p
 **Difficulty**: Medium  
 
 
+## Skills 
+
+* Required: C++, Basic applied math background
+* Preferred: Experience with mathematical software is a plus 
+
+
 ## Expected impact
 
 The project will be a very useful addition to package `volesti`.
