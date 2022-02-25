@@ -37,6 +37,13 @@ are ready to be used. A Matlab prototype will be given to the student.
 
 **Difficulty**: Medium  
 
+
+## Skills 
+
+* Required: C++
+* Preferred: Experience with statistical or other mathematical software is a plus 
+
+
 ## Expected impact  
 
 This project is expected to be very important to `GeomScale` project as it is about
