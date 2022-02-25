@@ -23,6 +23,13 @@ Basic documentation for the R version is required.
 
 **Difficulty**: Hard  
 
+
+## Skills 
+
+* Required: C++, Probability theory, Basic applied math background
+* Preferred: Experience with optimization or other mathematical software is a plus 
+
+
 ## Expected impact
 
 The projects will provide GeomScale with a state-of-the-art randomized solver for semi-definite programming, that will be comparable and in many cases will be faster than traditional SDP solvers.
