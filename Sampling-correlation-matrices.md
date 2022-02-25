@@ -23,6 +23,12 @@ Matlab prototypes for the implementations will be given to the student.
 **Difficulty**: Medium  
 
 
+## Skills 
+
+* Required: C++, Probability theory, Basic applied math background
+* Preferred: Experience with statistical or other mathematical software is a plus 
+
+
 ## Expected impact
 
 The project will be a very useful addition to package `volesti`. They will crucially contribute to the implementation
