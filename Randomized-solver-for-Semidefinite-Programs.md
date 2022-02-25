@@ -19,7 +19,9 @@ References:
 The project aims to two implementations of randomized algorithms from [B1], [B2] for solving semi-definite programs. 
 There should also be a comparison with existing open-source SDP solvers like SDPA.
 The code will be in C++ with R interfaces using `Rcpp`, following `volesti` structure. 
-Basic documentation for the R version is required.
+Basic documentation for the R version is required.  
+
+**Difficulty**: Hard  
 
 ## Expected impact
 
