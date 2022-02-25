@@ -18,8 +18,9 @@ However, the student will have to take into account other open-source R packages
 
 The student will have (i) to make research to find the most CRAN optimization packages that can solve LPs, (ii) to perform
 extended comparison experiments for the software in (i), and (iii) implement the computation of the maximum inner ball of a polytope
-in R. Then, the student will have to integrate the new function to the R interface of `volesti`.
+in R. Then, the student will have to integrate the new function to the R interface of `volesti`.  
 
+**Difficulty**: Easy  
 
 ## Expected impact
 
