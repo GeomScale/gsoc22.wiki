@@ -13,6 +13,7 @@ The aim of the project is to integrate the C++ implementation of MMCS algorithm 
 * has to read and follow the [instructions](https://opencobra.github.io/cobratoolbox/latest/contributing.html) of how to contribute C++ code in cobra toolbox.  
 * will prepare and submit a contribution.   
 
+**Difficulty**: Easy
 
 ## Expected impact
 
