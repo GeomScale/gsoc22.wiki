@@ -25,7 +25,12 @@ Automatic differentiation references and libraries:
 The student will have to integrate into `volesti` the three above software for automatic differentiation
 and perform extensive comparison experiments to decide which option is the most efficient.  
 
-**Difficulty**: Hard  
+**Difficulty**: Hard 
+
+## Skills 
+
+* Required: C++, Probability theory, Basic applied math background
+* Preferred: Experience with statistical or other mathematical software is a plus 
 
 ## Expected impact
 
