@@ -26,6 +26,13 @@ Various, user-friendly, input formats should be considered. In addition, we aim 
 
 **Difficulty**: Medium  
 
+
+## Skills 
+
+* Required: C++, Basic applied math background
+* Preferred: Experience with mathematical software is a plus 
+
+
 ## Expected impact
 
 The projects will provide GeomScale with a state-of-the-art SOS solver for SOS programs 
