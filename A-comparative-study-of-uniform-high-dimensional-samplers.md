@@ -9,7 +9,9 @@ Sampling from the uniform distribution of a convex region is a well-studied prob
 * New algorithms for uniform sampling
 * Comparison with existing ones / Implement statistical tests for convergence
 * Polytope database for evaluation of the methods
-* Documentation / R vignette
+* Documentation / R vignette  
+
+**Difficulty**: Easy
 
 ## Expected impact
 
