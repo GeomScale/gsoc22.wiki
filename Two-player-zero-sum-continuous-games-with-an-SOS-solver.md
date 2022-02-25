@@ -22,8 +22,9 @@ References:
 ## Details of your coding project
 
 The project targets efficient parsers for univariate and multivariate polynomials to be used as an input to the SOS solver.
-Various, user-friendly, input formats should be considered. In addition, we aim to build a database of optimization problems for SOS, mainly coming for (2-player) continuous games, that we will use to perform extensive experiments to fine-tune the existing implementation. 
+Various, user-friendly, input formats should be considered. In addition, we aim to build a database of optimization problems for SOS, mainly coming for (2-player) continuous games, that we will use to perform extensive experiments to fine-tune the existing implementation.  
 
+**Difficulty**: Medium  
 
 ## Expected impact
 
