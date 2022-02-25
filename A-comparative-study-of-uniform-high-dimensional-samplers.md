@@ -13,6 +13,11 @@ Sampling from the uniform distribution of a convex region is a well-studied prob
 
 **Difficulty**: Easy
 
+## Skills 
+
+* Required: C++, R, Probability theory
+* Preferred: Experience with statistical or other mathematical software is a plus
+
 ## Expected impact
 
 The project aims in creating a reference point in practical sampling from convex regions in high-dimensions (up to an order of thousands).
