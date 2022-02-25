@@ -33,7 +33,9 @@ for the new implementations. The proposed programming language is C++ because th
 implemented code will have to be added to `volesti` package and `GeomScale` project
 in general. Of course, the implementation will be based on the current software of
 `volesti`, so the basic geometrical concepts (polytopes, boundary reflections, ODE solvers)
-are ready to be used. 
+are ready to be used. A Matlab prototype will be given to the student.  
+
+**Difficulty**: Medium  
 
 ## Expected impact  
 
