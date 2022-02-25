@@ -31,6 +31,13 @@ The student will have to follow the implementation in `volesti` to solve a Semid
 
 **Difficulty**: Hard
 
+
+## Skills 
+
+* Required: C++, R
+* Preferred: Experience with optimization or other mathematical software is a plus 
+
+
 ## Expected impact
 
 The projects will provide GeomScale with a state-of-the-art randomized solver for linear programs, that will be comparable and in many cases faster than existing and well-known open-source LP solvers. It will also provide an efficient implementation for sampling in non-convex domains.
