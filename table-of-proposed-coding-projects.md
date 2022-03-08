@@ -21,8 +21,8 @@ Contributors, please look for a project that interests you in the table below. B
 [Integrate volesti sampling routines into cobra MATLAB toolbox](https://github.com/GeomScale/gsoc2022/wiki/Integrate-volesti-C---sampling-routines-into-cobra-MATLAB-toolbox) | E Tsigaridas, V Fisikopoulos, A Chalkis | C++/MATLAB | 350 |  
 [A comparative study of uniform high-dimensional samplers](https://github.com/GeomScale/gsoc2022/wiki/A-comparative-study-of-uniform-high-dimensional-samplers) |  A Chalkis, M. Papachristou, E Tsigaridas | C++/R | 175 |  
 [Sampling from a parametric polynomial curve](https://github.com/GeomScale/gsoc2022/wiki/Sampling-from-a-parametric-polynomial-curve) | A Chalkis, C Katsamaki, J Tonelli Cueto | C++/R | 175 |  
-[Sampling correlation matrices](https://github.com/GeomScale/gsoc2022/wiki/Exclude-Lpsolve-from-R-interface-of-volesti) | V. Arakelian, A Chalkis | C++ | 175 |  
-[Exclude Lpsolve from R interface of volesti](https://github.com/GeomScale/gsoc2022/wiki/Sampling-correlation-matrices) | Z. Zafeirakopoulos, M. Christoforou, A Chalkis | R | 175 |  
+[Sampling correlation matrices](https://github.com/GeomScale/gsoc2022/wiki/Sampling-correlation-matrices) | V. Arakelian, A Chalkis | C++ | 175 |  
+[Exclude Lpsolve from R interface of volesti](https://github.com/GeomScale/gsoc2022/wiki/Exclude-Lpsolve-from-R-interface-of-volesti) | Z. Zafeirakopoulos, M. Christoforou, A Chalkis | R | 175 |  
 [Automatic differentiation support in volesti](https://github.com/GeomScale/gsoc2022/wiki/Automatic-differentiation-support-in-volesti) | M Papachristou, E Tsigaridas | C++ | 175 |  
 
 
