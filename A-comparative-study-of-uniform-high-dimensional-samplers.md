@@ -1,9 +1,9 @@
 ## Overview 
 
 Sampling from the uniform distribution of a convex region is a well-studied problem useful in many applications and lies in the core of GeomScale activities. This project aims 
-(a) to implement the random walks for uniform sampling that are not implemented in `volesti`, 
-(b) to implement the most important statistical tests for checking convergence to the target distribution, 
-(c) to compare the mixing times in practice through extensive experiments.
+1. to implement the random walks for uniform sampling that are not implemented in `volesti`, 
+2. to implement the most important statistical tests for checking convergence to the target distribution, 
+3. to compare the mixing times in practice through extensive experiments.
 
 
 ## Details of your coding project
