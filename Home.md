@@ -18,7 +18,7 @@ In short, each contributor selected for a GSoC project will get paid to work on 
 - For real time communication contributors and mentors can use [gitter](https://gitter.im/GeomScale/community?utm_source=share-link&utm_medium=link&utm_campaign=share-link).  
 - If **GeomScale** is accepted as a GSoC project, Google will award a certain number of contributor slots.
 - The project administrators and mentors of **GeomScale** will rank projects in order of application quality and importance to the **GeomScale** project, and the top projects will be funded.
-- Contributors get paid a [stipend](https://summerofcode.withgoogle.com/rules) by Google for writing free/open-source code for a fixed period during the summer.
+- Contributors get paid a [stipend](https://developers.google.com/open-source/gsoc/help/student-stipends) by Google for writing free/open-source code for a fixed period during the summer.
 - Mentors get code written for their project, but no money.
   
 ### Proposed Projects 
