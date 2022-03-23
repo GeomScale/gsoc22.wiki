@@ -13,7 +13,7 @@ Contributors, please look for a project that interests you in the table below. B
  Proposal                        | Mentors                  | Languages | Hours |
 ---------------------------------|--------------------------|-----------|------|
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |      |
- [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2022/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | V Fisikopoulos, M Papachristou, E Tsigaridas | C++ | 350 |  
+ [Simulated Annealing for high dimensional log concave sampling](https://github.com/GeomScale/gsoc2022/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | V Fisikopoulos, M Papachristou, E Tsigaridas | C++ | 350 |  
 [Randomized SDP solver](https://github.com/GeomScale/gsoc2022/wiki/Randomized-solver-for-Semidefinite-Programs) | E Tsigaridas, V Fisikopoulos, A Chalkis  | C++/R | 350 |  
 [Sampling with Riemannian Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2022/wiki/Sampling-with-Riemannian-Hamiltonian-Monte-Carlo) | A Chalkis, V Fisikopoulos, M Papachristou | C++/Matlab | 350 |
 [A comparative study of uniform high-dimensional samplers](https://github.com/GeomScale/gsoc2022/wiki/A-comparative-study-of-uniform-high-dimensional-samplers) |  A Chalkis, M. Papachristou, E Tsigaridas | C++/R | 175 |  
