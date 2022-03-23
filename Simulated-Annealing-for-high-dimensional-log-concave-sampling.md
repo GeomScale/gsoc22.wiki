@@ -14,7 +14,7 @@ multivariate distributions truncated by a polytope or a spectrahedron with [HMC]
 It employs several integrators for the ODE that HMC step requires with the most efficient being the
 [leapfrog integrator](https://github.com/GeomScale/volesti/blob/develop/include/ode_solvers/leapfrog.hpp). However, when the log-concave distribution is extremely skinny
 the mixing rate of those random walks could be arbitrarily small. The current implementation
-can not efficiently handle those cases. The current project will contribute to `volesti` with
+can not efficiently handle those cases. This project will contribute to `volesti` with
 a new implementation of a practical simulated annealing scheme that would address these hard instances.
 
 
