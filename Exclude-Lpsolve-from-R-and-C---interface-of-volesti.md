@@ -4,21 +4,21 @@ Lpsolve is a C package (with R interface) to solve Linear Programs (LPs). GeomaS
 uses the C code of Lpsolve to solve LPs. These computations are useful to compute the maximum interior ball
 of a convex polytope. However, for several high-dimensional polytopes, Lpsolve fails to compute the inner
 ball correctly. This leads to an unexpected halt of `volesti`.
-The project will exclude from the R interface of `volesti` the Lpsolve solver and replace it 
-with other R software that can solve LPs.
+The project will exclude from the R and C++ interfaces of `volesti` the Lpsolve solver and replace it 
+with other R and C++ software that can solve LPs.
 
 
 ## Related work
 
 A few CRAN R packages that can solve LPs are: (i) [nloptr](https://CRAN.R-project.org/package=nloptr), (ii) [quadprog](https://CRAN.R-project.org/package=quadprog), (iii) [qpmadr](https://CRAN.R-project.org/package=qpmadr), (iv) [ipop](https://cran.r-project.org/web/packages/ROI.plugin.ipop/index.html).
-However, the student will have to take into account other open-source R packages.  
+However, the student will have to take into account other open-source R and C++ packages.  
 
 
 ## Details of your coding project
 
-The student will have (i) to make research to find the most CRAN optimization packages that can solve LPs, (ii) to perform
-extended comparison experiments for the software in (i), and (iii) implement the computation of the maximum inner ball of a polytope
-in R. Then, the student will have to integrate the new function to the R interface of `volesti`.  
+The student will have (i) to make research to find the most CRAN optimization packages that can solve LPs, (ii) repeat step (i) for C++ software, and (iii) to perform
+extended comparison experiments for the software in (i) and (ii), and (iii) implement the computation of the maximum inner ball of a polytope
+in R and C++. Then, the student will have to integrate the new function to the R and C++ interface of `volesti`.  
 
 **Difficulty**: Easy  
 
@@ -48,8 +48,8 @@ Students, please contact the first and the third mentor after completing at leas
 
 Students, please do one or more of the following tests before contacting the mentors above.
 
-- Easy: Built and run the R interface of `volesti`. Compute the maximum ball of a polytope using the existing function.  
--Medium: Report one more CRAN package except nloptr, quadprog, solveqp and ipop that can compute the maximum ball of a polytope.  
+- Easy: Built and run the R and C++ interfaces of `volesti`. Compute the maximum ball of a polytope using the existing functions.  
+- Medium: Report one more CRAN package except for nloptr, quadprog, solveqp, and ipop that can compute the maximum ball of a polytope. Report also 2 open-source C++ packages that solve linear programs.  
 - Hard: Implement the maximum ball computation with CRAN package `nloptr`.  
 
 
