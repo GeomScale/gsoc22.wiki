@@ -39,7 +39,7 @@ are ready to be used. A Matlab prototype will be given to the student.
 
 ## Expected impact  
 
-This is a high-priority problem for `GeomScale` org. 
+This is a high-priority project for `GeomScale` org. 
 It is expected to be very helpful to `GeomScale` sampling software as it is about
 efficient sampling from log-concave or general distributions which appear in many applications.
 Moreover, it will be an important stepping stone towards high dimensional MCMC sampling
