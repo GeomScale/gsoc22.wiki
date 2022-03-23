@@ -19,7 +19,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Exclude Lpsolve from R and Cpp interfaces of volesti](https://github.com/GeomScale/gsoc2022/wiki/Exclude-Lpsolve-from-R-and-Cpp-interface-of-volesti) | Z Zafeirakopoulos, M Christoforou, A Chalkis |  C++/R | 350 |  
 [Counting linear extensions with volume computation](https://github.com/GeomScale/gsoc2022/wiki/Counting-linear-extensions-with-volume-computation) | V Fisikopoulos, E Tsigaridas, M Bender | C++ | 350 |  
 [A comparative study of uniform high-dimensional samplers](https://github.com/GeomScale/gsoc2022/wiki/A-comparative-study-of-uniform-high-dimensional-samplers) |  A Chalkis, M Papachristou, E Tsigaridas | C++/R | 175 |  
-[Sampling correlation matrices](https://github.com/GeomScale/gsoc2022/wiki/Sampling-correlation-matrices) | V. Arakelian, A Chalkis | C++ | 175 |  
+[Sampling correlation matrices](https://github.com/GeomScale/gsoc2022/wiki/Sampling-correlation-matrices) | V Arakelian, A Chalkis | C++ | 175 |  
 [Automatic differentiation support in volesti](https://github.com/GeomScale/gsoc2022/wiki/Automatic-differentiation-support-in-volesti) | M Papachristou, E Tsigaridas | C++ | 175 |  
 [Memory allocation in facet redundancy removal in dingo](https://github.com/GeomScale/gsoc2022/wiki/Memory-allocation-in-facet-redundancy-removal-in-dingo) | A Chalkis, V Fisikopoulos, E Tsigaridas | Python | 175 | 
 
