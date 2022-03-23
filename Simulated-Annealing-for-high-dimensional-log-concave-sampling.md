@@ -46,7 +46,7 @@ Moreover, it will be an important stepping stone towards high dimensional MCMC s
 with open source software, addressing some important applications in biology and bayesian inference.  
 
 
-[1] [Simulated Annealing for Convex Optimization, A. Kalai, S. Vempala](https://dl.acm.org/doi/10.1287/moor.1060.0194)
+[1] [Simulated Annealing for Convex Optimization, A. Kalai, S. Vempala](https://dl.acm.org/doi/10.1287/moor.1060.0194)  
 [2] [Fast Algorithms for Logconcave Functions: Sampling, Rounding, Integration and Optimization, L. Lovasz, S. Vempala](https://ieeexplore.ieee.org/document/4031343)
 
 ## Mentors
