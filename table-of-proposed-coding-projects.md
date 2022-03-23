@@ -21,6 +21,7 @@ Contributors, please look for a project that interests you in the table below. B
 [A comparative study of uniform high-dimensional samplers](https://github.com/GeomScale/gsoc2022/wiki/A-comparative-study-of-uniform-high-dimensional-samplers) |  A Chalkis, M. Papachristou, E Tsigaridas | C++/R | 175 |  
 [Sampling correlation matrices](https://github.com/GeomScale/gsoc2022/wiki/Sampling-correlation-matrices) | V. Arakelian, A Chalkis | C++ | 175 |  
 [Automatic differentiation support in volesti](https://github.com/GeomScale/gsoc2022/wiki/Automatic-differentiation-support-in-volesti) | M Papachristou, E Tsigaridas | C++ | 175 |  
+[Memory allocation in facet redundancy removal in dingo](https://github.com/GeomScale/gsoc2022/wiki/Memory-allocation-in-facet-redundancy-removal-in-dingo) | A Chalkis, V. Fisikopoulos, E Tsigaridas | Python | 175 | 
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
