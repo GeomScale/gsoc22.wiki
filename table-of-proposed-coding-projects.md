@@ -21,6 +21,7 @@ Contributors, please look for a project that interests you in the table below. B
 [A comparative study of uniform high-dimensional samplers](https://github.com/GeomScale/gsoc2022/wiki/A-comparative-study-of-uniform-high-dimensional-samplers) |  A Chalkis, M Papachristou, E Tsigaridas | C++/R | 175 |  
 [Sampling correlation matrices](https://github.com/GeomScale/gsoc2022/wiki/Sampling-correlation-matrices) | V Arakelian, A Chalkis | C++ | 175 |  
 [Automatic differentiation support in volesti](https://github.com/GeomScale/gsoc2022/wiki/Automatic-differentiation-support-in-volesti) | M Papachristou, E Tsigaridas | C++ | 175 |  
+[Building an R interface to use volesti for financial applications](https://github.com/GeomScale/gsoc2022/wiki/Building-an-R-interface-to-use-volesti-for-financial-applications) | C Bachelard, A Chalkis, V Fisikopoulos, E Tsigaridas | R | 175 |  
 [Memory allocation in facet redundancy removal in dingo](https://github.com/GeomScale/gsoc2022/wiki/Memory-allocation-in-facet-redundancy-removal-in-dingo) | A Chalkis, V Fisikopoulos, E Tsigaridas | Python | 175 |  
 [Expose random walk C++ implementations in dingo](https://github.com/GeomScale/gsoc2022/wiki/Expose-random-walk-Cpp-implementations-in-dingo) | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/Python | 175 | 
 
