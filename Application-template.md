@@ -1,6 +1,6 @@
 This is a template that is highly recommended to follow for your applications for **GeomScale** GSoC projects. It is based on the respective template of the **R-project** for GSoC. 
 
-Please read this [application](https://drive.google.com/file/d/1RYuV9jH2emtNDvRGjItupsfTNULBvMeN/view?usp=sharing) for GSoC 2019 to have an idea how a successful application looks like. 
+Please read [application example 1](https://drive.google.com/file/d/1RYuV9jH2emtNDvRGjItupsfTNULBvMeN/view?usp=sharing),  [application example 2](https://drive.google.com/file/d/1rwDUOWpCr2UdEMvmYebPNWus8jNM14Pc/view) to have an idea how a successful application looks like. 
 
 ## Project info
 
